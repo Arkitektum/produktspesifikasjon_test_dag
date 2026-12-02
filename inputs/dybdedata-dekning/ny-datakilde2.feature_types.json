@@ -61,12 +61,13 @@
           },
           {
             "name": "noyaktighet",
-            "type": "Integer",
+            "type": "NoyaktighetEgen",
             "description": "Punktstandardavviket i grunnriss for punkter samt tverravvik for linjer.\n\nMerknad:\nOppgitt i cm",
             "cardinality": "1",
             "taggedValues": {
               "SOSI_navn": "NØYAKTIGHET"
-            }
+            },
+            "attributes": []
           },
           {
             "name": "synbarhet",
@@ -5036,12 +5037,13 @@
           },
           {
             "name": "noyaktighet",
-            "type": "Integer",
+            "type": "NoyaktighetEgen",
             "description": "Punktstandardavviket i grunnriss for punkter samt tverravvik for linjer.\n\nMerknad:\nOppgitt i cm",
             "cardinality": "1",
             "taggedValues": {
               "SOSI_navn": "NØYAKTIGHET"
-            }
+            },
+            "attributes": []
           },
           {
             "name": "synbarhet",
