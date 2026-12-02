@@ -8,7 +8,14 @@
         "type": "NoyaktighetEgen2",
         "description": "Polygon som viser geografisk utstrekning",
         "cardinality": "1",
-        "attributes": []
+        "attributes": [
+          {
+            "name": "punkt",
+            "type": "GM_Point",
+            "cardinality": "0..1",
+            "description": ""
+          }
+        ]
       },
       {
         "name": "posisjon",
@@ -68,7 +75,14 @@
             "taggedValues": {
               "SOSI_navn": "NØYAKTIGHET"
             },
-            "attributes": []
+            "attributes": [
+              {
+                "name": "punkt",
+                "type": "GM_Point",
+                "cardinality": "0..1",
+                "description": ""
+              }
+            ]
           },
           {
             "name": "synbarhet",
@@ -5044,7 +5058,14 @@
             "taggedValues": {
               "SOSI_navn": "NØYAKTIGHET"
             },
-            "attributes": []
+            "attributes": [
+              {
+                "name": "punkt",
+                "type": "GM_Point",
+                "cardinality": "0..1",
+                "description": ""
+              }
+            ]
           },
           {
             "name": "synbarhet",
