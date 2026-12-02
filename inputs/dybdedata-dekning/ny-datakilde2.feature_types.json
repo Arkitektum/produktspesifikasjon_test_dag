@@ -5,7 +5,7 @@
     "attributes": [
       {
         "name": "område",
-        "type": "NoyaktighetEgen",
+        "type": "NoyaktighetEgen2",
         "description": "Polygon som viser geografisk utstrekning",
         "cardinality": "1",
         "attributes": []
@@ -62,7 +62,7 @@
           },
           {
             "name": "noyaktighet",
-            "type": "NoyaktighetEgen",
+            "type": "NoyaktighetEgen2",
             "description": "Punktstandardavviket i grunnriss for punkter samt tverravvik for linjer.\n\nMerknad:\nOppgitt i cm",
             "cardinality": "1",
             "taggedValues": {
@@ -5038,7 +5038,7 @@
           },
           {
             "name": "noyaktighet",
-            "type": "NoyaktighetEgen",
+            "type": "NoyaktighetEgen2",
             "description": "Punktstandardavviket i grunnriss for punkter samt tverravvik for linjer.\n\nMerknad:\nOppgitt i cm",
             "cardinality": "1",
             "taggedValues": {
