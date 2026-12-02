@@ -5,9 +5,10 @@
     "attributes": [
       {
         "name": "område",
-        "type": "GM_Surface",
+        "type": "NoyaktighetEgen",
         "description": "Polygon som viser geografisk utstrekning",
-        "cardinality": "1"
+        "cardinality": "1",
+        "attributes": []
       },
       {
         "name": "posisjon",
