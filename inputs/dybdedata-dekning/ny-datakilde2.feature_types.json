@@ -37,6 +37,95 @@
             "description": "lokal id"
           }
         ]
+      },
+      {
+        "name": "posisjonTest",
+        "type": "Posisjonskvalitet",
+        "cardinality": "0..1",
+        "description": "test",
+        "attributes": [
+          {
+            "name": "datafangstmetode",
+            "type": "Datafangstmetode",
+            "description": "Metode for datafangst.\nEgenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
+            "cardinality": "1",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode"
+            },
+            "taggedValues": {
+              "SOSI_navn": "DATAFANGSTMETODE"
+            }
+          },
+          {
+            "name": "noyaktighet",
+            "type": "Integer",
+            "description": "Punktstandardavviket i grunnriss for punkter samt tverravvik for linjer.\n\nMerknad:\nOppgitt i cm",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "NØYAKTIGHET"
+            }
+          },
+          {
+            "name": "synbarhet",
+            "type": "Synbarhet",
+            "description": "Hvor godt den kartlagte detalj var synbar ved kartleggingen.",
+            "cardinality": "0..1",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [
+                {
+                  "value": "Fullt ut synlig/gjenfinnbar i terrenget",
+                  "label": "Fullt ut synlig/gjenfinnbar i terrenget (default-verdi)."
+                },
+                {
+                  "value": "Dårlig gjenfinnbar i terreng",
+                  "label": "Forøvrig grei å innmåle. (Benyttes bl.a. for innmåling av ledninger på lukket grøft)."
+                },
+                {
+                  "value": "Middels synlig i flybilde/modell",
+                  "label": "Middels synlig i flybilde/modell."
+                },
+                {
+                  "value": "Dårlig/ikke synlig i flybilde/modell",
+                  "label": "Dårlig/ikke synlig i flybilde/modell."
+                }
+              ],
+              "definition": "hvor godt den kartlagte detalj var synbar ved kartleggingen",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/synbarhet"
+            },
+            "taggedValues": {
+              "SOSI_navn": "SYNBARHET"
+            }
+          },
+          {
+            "name": "datafangstmetodeHøyde",
+            "type": "Datafangstmetode",
+            "description": "Metode brukt for høyderegistrering av posisjon.\nDet er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.",
+            "cardinality": "0..1",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode"
+            },
+            "taggedValues": {
+              "SOSI_navn": "DATAFANGSTMETODEHØYDE"
+            }
+          },
+          {
+            "name": "nøyaktighetHøyde",
+            "type": "Integer",
+            "description": "Nøyaktighet for høyden i cm.",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "H-NØYAKTIGHET"
+            }
+          }
+        ]
       }
     ],
     "abstract": false,
@@ -4946,7 +5035,7 @@
             }
           },
           {
-            "name": "nøyaktighet",
+            "name": "noyaktighet",
             "type": "Integer",
             "description": "Punktstandardavviket i grunnriss for punkter samt tverravvik for linjer.\n\nMerknad:\nOppgitt i cm",
             "cardinality": "1",
