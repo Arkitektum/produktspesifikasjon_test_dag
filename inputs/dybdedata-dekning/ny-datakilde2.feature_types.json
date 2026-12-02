@@ -177,6 +177,34 @@
             }
           }
         ]
+      },
+      {
+        "name": "kontaktinfo",
+        "type": "Kontaktinfo2",
+        "cardinality": "0..1",
+        "description": "",
+        "attributes": [
+          {
+            "name": "postadresse",
+            "type": "Postadresse",
+            "cardinality": "0..1",
+            "description": "",
+            "attributes": [
+              {
+                "name": "gate",
+                "type": "CharacterString",
+                "cardinality": "0..1",
+                "description": ""
+              },
+              {
+                "name": "postadresse",
+                "type": "CharacterString",
+                "cardinality": "0..1",
+                "description": ""
+              }
+            ]
+          }
+        ]
       }
     ],
     "abstract": false,
