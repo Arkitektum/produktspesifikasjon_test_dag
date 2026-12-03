@@ -111,7 +111,7 @@
               ],
               "definition": "hvor godt den kartlagte detalj var synbar ved kartleggingen",
               "asDictionary": "true",
-              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/synbarhet"
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/synbarhet2"
             },
             "taggedValues": {
               "SOSI_navn": "SYNBARHET"
@@ -5157,7 +5157,7 @@
               ],
               "definition": "hvor godt den kartlagte detalj var synbar ved kartleggingen",
               "asDictionary": "true",
-              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/synbarhet"
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/synbarhet2"
             },
             "taggedValues": {
               "SOSI_navn": "SYNBARHET"
