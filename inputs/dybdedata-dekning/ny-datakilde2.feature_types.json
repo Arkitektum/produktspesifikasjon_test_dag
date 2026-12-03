@@ -61,7 +61,7 @@
               "kind": "codelist",
               "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
               "asDictionary": "true",
-              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode2"
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode"
             },
             "taggedValues": {
               "SOSI_navn": "DATAFANGSTMETODE"
@@ -126,7 +126,7 @@
               "kind": "codelist",
               "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
               "asDictionary": "true",
-              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode2"
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode"
             },
             "taggedValues": {
               "SOSI_navn": "DATAFANGSTMETODEHØYDE"
@@ -5107,7 +5107,7 @@
               "kind": "codelist",
               "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
               "asDictionary": "true",
-              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode2"
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode"
             },
             "taggedValues": {
               "SOSI_navn": "DATAFANGSTMETODE"
@@ -5172,7 +5172,7 @@
               "kind": "codelist",
               "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
               "asDictionary": "true",
-              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode2"
+              "codeList": "https://register.geonorge.no/sosi-kodelister/havnedata/datafangstmetode"
             },
             "taggedValues": {
               "SOSI_navn": "DATAFANGSTMETODEHØYDE"
