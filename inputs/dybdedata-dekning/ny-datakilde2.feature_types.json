@@ -13,7 +13,7 @@
             "name": "punkt",
             "type": "GM_Point",
             "cardinality": "0..1",
-            "description": ""
+            "description": "Def1"
           }
         ]
       },
@@ -80,7 +80,7 @@
                 "name": "punkt",
                 "type": "GM_Point",
                 "cardinality": "0..1",
-                "description": ""
+                "description": "Def1"
               }
             ]
           },
@@ -5126,7 +5126,7 @@
                 "name": "punkt",
                 "type": "GM_Point",
                 "cardinality": "0..1",
-                "description": ""
+                "description": "Def1"
               }
             ]
           },
