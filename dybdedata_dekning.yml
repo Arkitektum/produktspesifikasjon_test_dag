@@ -1,7 +1,7 @@
 metadataId: 7fd4a1f7-be17-4dcb-8a16-df891dd0be9c
 output_directory: produktspesifikasjon
 product_slug: dybdedata_dekning
-updated: '2026-10-22'
+updated: '2026-12-11'
 scopes:
 - name: Ny datakilde2
   url: inputs/dybdedata-dekning/ny-datakilde2.feature_types.json
