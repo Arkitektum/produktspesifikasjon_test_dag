@@ -4,6 +4,8 @@ product_slug: dybdedata_dekning
 updated: '2026-12-14'
 scopes:
 - name: Ny datakilde2
-  url: inputs/dybdedata-dekning/ny-datakilde2.feature_types.json
-  generator: custom
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/FKB/FKB-Arealbruk-5.0.2.xml
+  generator: xmi
   description: ''
+  package: EAPK_600EBBE1_185C_4530_8D5E_8500D64DC51B
+  package_name: FKB-Arealbruk-5.0.2
